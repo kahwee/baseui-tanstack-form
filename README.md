@@ -8,8 +8,7 @@ This checkout supports **React 18.2–18.x**, not React 19.
 
 ## Install locally
 
-`baseui-tanstack-form@1.0.6` is an **unpublished candidate**. The npm package endpoint
-returned 404 on October 28, 2026; the name is not confirmed as reserved.
+`baseui-tanstack-form@1.0.7` is an unpublished candidate. Build and install the local archive.
 From this checkout, use Bun 1.4.5:
 
 ```sh
@@ -17,7 +16,7 @@ bun ci
 bun run check
 bun pm pack
 # In your React 18 app:
-npm install /path/to/baseui-tanstack-form-1.0.6.tgz @tanstack/react-form baseui react@18 react-dom@18 zod@4 styletron-engine-atomic styletron-react
+npm install /path/to/baseui-tanstack-form-1.0.7.tgz @tanstack/react-form baseui react@18 react-dom@18 zod@4 styletron-engine-atomic styletron-react
 ```
 
 Render inside [Base Web and Styletron providers](USAGE.md):
