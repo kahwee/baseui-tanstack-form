@@ -4,17 +4,19 @@ This guide describes the checked-in workflows. Follow each linked YAML file for 
 
 ## Workflows
 
-| Workflow                           | Events                      | Jobs               |
-| ---------------------------------- | --------------------------- | ------------------ |
-| [ci.yml](workflows/ci.yml)         | `push`, `pull_request`      | `lint-typecheck`   |
-| [static.yml](workflows/static.yml) | `push`, `workflow_dispatch` | `build-and-deploy` |
+| Workflow                           | Events                      | Jobs              |
+| ---------------------------------- | --------------------------- | ----------------- |
+| [ci.yml](workflows/ci.yml)         | `push`, `pull_request`      | `lint-typecheck`  |
+| [static.yml](workflows/static.yml) | `push`, `workflow_dispatch` | `build`, `deploy` |
 
 ## Parallel steps
 
 Independent checks use GitHub Actions [native parallel steps](https://github.blog/changelog/2026-06-25-actions-steps-can-now-be-run-in-parallel/). The following groups run concurrently within a job:
 
 - [ci.yml](workflows/ci.yml), job `lint-typecheck`: `Formatting`; `Bun check`; `Test`; `Audit`.
-- [static.yml](workflows/static.yml), job `build-and-deploy`: `Check formatting`; `Bun check`; `Test`; `Audit`.
+- [static.yml](workflows/static.yml), job `build`: `Check formatting`; `Bun check`; `Test`; `Audit`.
+
+The Pages deploy job waits for the build job and selects the artifact from that build attempt.
 
 Steps after a group wait for it to finish. Keep prerequisites before the group and dependent build, package, or deployment work afterward. Do not run commands that overwrite the same build directory or coverage output together. Parallel steps share the job workspace; they do not provide separate machines.
 
