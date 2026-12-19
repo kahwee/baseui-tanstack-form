@@ -9,7 +9,7 @@ This checkout supports **React 18.2–18.x**, not React 19.
 ## Install locally
 
 `baseui-tanstack-form@1.0.7` is an unpublished candidate. Build and install the local archive.
-From this checkout, use Bun 1.4.5:
+From this checkout, use Bun 1.5.0:
 
 ```sh
 bun ci
