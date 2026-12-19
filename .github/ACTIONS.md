@@ -32,7 +32,7 @@ and release-proposal references use immutable commit pins with version comments.
 | [actions/configure-pages](https://github.com/actions/configure-pages)             | `v6.0.0`       | `45bfe0192ca1faeb007ade9deae92b16b8254a0d` |
 | [actions/deploy-pages](https://github.com/actions/deploy-pages)                   | `v5.0.1`       | `368f82528645a54fb793d4d04e342629a3f51346` |
 | [actions/setup-node](https://github.com/actions/setup-node)                       | `v7.2.0`       | `8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce` |
-| [actions/upload-pages-artifact](https://github.com/actions/upload-pages-artifact) | `v5.0.0`       | `fc324d3547104276b827a68afc52ff2a11cc49c9` |
+| [actions/upload-pages-artifact](https://github.com/actions/upload-pages-artifact) | `v5.0.1`       | `184611a949513b20f61dfa428290541c8711cfdf` |
 | [oven-sh/setup-bun](https://github.com/oven-sh/setup-bun)                         | `v2.2.0`       | `0c5077e51419868618aeaa5fe8019c62421857d6` |
 
 ## Greenkeeping
